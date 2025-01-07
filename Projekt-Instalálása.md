@@ -13,9 +13,14 @@ Terminal-> New Terminal
 1. php artisan serve
 
 ## Egyéb:
-**doctrine/dbal** csomag telepítése:
+
+### **doctrine/dbal** csomag telepítése:
 
 composer require doctrine/dbal
+
+### Csomagok frissítése:
+
+composer update
 
 ## Adatbázis Inicializálások:
 
