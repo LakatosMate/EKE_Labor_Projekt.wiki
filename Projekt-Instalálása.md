@@ -22,7 +22,12 @@ composer require doctrine/dbal
 
 composer update
 
-## Adatbázis Inicializálások:
+## Adatbázis:
+
+### Oszlop nevének modósítása:
+
+php artisan make:migration modify_column_in_users_table --table=users
+
 
 ### Users tábla admin létrehozása:
 
