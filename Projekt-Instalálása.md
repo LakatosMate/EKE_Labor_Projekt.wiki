@@ -22,16 +22,29 @@ composer require doctrine/dbal
 
 composer update
 
+# Laravel
+
 ## Adatbázis:
 
 ### Oszlop nevének modósítása:
 
 php artisan make:migration modify_column_in_users_table --table=users
 
-
 ### Users tábla admin létrehozása:
 
 php artisan db:seed --class=UsersTableSeeder
+
+## Route
+**Route-ok listázása:**
+
+php artisan route:list<br>
+
+**Route Chache törlés:**
+
+Amennyiben létrehoztad a új kontrollert és a web.php-ban is bele van írva viszont route hibát kapsz.<br>
+
+php artisan route:clear<br>
+php artisan route:cache
 
 
 
